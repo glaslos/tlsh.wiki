@@ -1,5 +1,7 @@
 func New() (tlsh.Tlsh)
+
 type FuzzyReader
+
 type Tlsh
 * func HashFile(filename string) (err error)
 * func HashBytes(blob []byte) (err error)
